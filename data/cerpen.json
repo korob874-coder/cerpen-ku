@@ -1,0 +1,23 @@
+ {
+  "cerpen": [
+    {
+      "id": 1,
+      "title": "Senja di Pelabuhan Kecil",
+      "genre": "romance",
+      "content": "Isi cerpen lengkap akan ditampilkan di sini...",
+      "excerpt": "Di pelabuhan kecil itu, aku pertama kali bertemu dengannya. Senja mulai turun, meninggalkan jejak jingga di permukaan air yang tenang...",
+      "image": "/uploads/senja-pelabuhan.jpg",
+      "date": "2024-01-15T10:00:00.000Z"
+    }
+  ],
+  "comments": {
+    "1": [
+      {
+        "id": 1,
+        "name": "Pembaca Setia",
+        "text": "Cerita yang sangat menyentuh hati!",
+        "date": "2024-01-16T08:30:00.000Z"
+      }
+    ]
+  }
+}

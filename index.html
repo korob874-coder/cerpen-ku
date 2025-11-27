@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kumpulan Cerpen - Baca Cerita Pendek Gratis</title>
+    <meta name="description" content="Website kumpulan cerpen gratis oleh Bagas Koro">
+    <meta property="og:title" content="Kumpulan Cerpen - Baca Cerita Pendek Gratis">
+    <meta property="og:description" content="Website kumpulan cerpen gratis oleh Bagas Koro">
+    <meta property="og:image" content="/uploads/default-og.jpg">
+    <meta property="og:url" content="https://website-cerpen-kamu.render.com">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">CerpenKu</a>
+            </div>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Beranda</a>
+                <a href="#kategori" class="nav-link">Kategori</a>
+                <a href="about.html" class="nav-link">Tentang</a>
+                <a href="admin.html" class="nav-link admin-btn">Admin</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Selamat Datang di Dunia Cerita</h1>
+            <p>Temukan berbagai cerita pendek menarik dari berbagai genre</p>
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Cari cerpen...">
+                <button onclick="searchCerpen()"><i class="fas fa-search"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kategori Section -->
+    <section id="kategori" class="categories">
+        <h2>Genre Cerpen</h2>
+        <div class="category-list">
+            <button class="category-btn active" onclick="filterCerpen('all')">Semua</button>
+            <button class="category-btn" onclick="filterCerpen('romance')">Romantis</button>
+            <button class="category-btn" onclick="filterCerpen('horror')">Horor</button>
+            <button class="category-btn" onclick="filterCerpen('fantasy')">Fantasi</button>
+            <button class="category-btn" onclick="filterCerpen('mystery')">Misteri</button>
+            <button class="category-btn" onclick="filterCerpen('drama')">Drama</button>
+        </div>
+    </section>
+
+    <!-- Cerpen List -->
+    <section class="cerpen-list">
+        <div id="cerpenContainer" class="cerpen-grid">
+            <!-- Cerpen akan dimuat di sini -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>CerpenKu</h3>
+                <p>Tempat kumpulan cerpen yang bisa dibaca gratis</p>
+            </div>
+            <div class="footer-section">
+                <h3>Kontak</h3>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Dibuat oleh Bagas Koro</p>
+        </div>
+    </footer>
+
+    <!-- Modal untuk membaca cerpen -->
+    <div id="cerpenModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modalBody">
+                <!-- Konten cerpen akan dimuat di sini -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
